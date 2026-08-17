@@ -1,0 +1,10 @@
+{
+    "files": [
+        "widget.py",
+        "model_TTM.py",
+        "Window_choice.ui",
+        "model_laser.py",
+        "Window1.ui",
+        "Window2.ui"
+    ]
+}
